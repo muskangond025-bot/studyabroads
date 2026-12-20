@@ -1,24 +1,21 @@
-# Event Experience Website
+# Global Path — Study Abroad Website
 
-An event-focused website project with dedicated sections for event types, services, featured events, venues, testimonials, FAQs, and enquiries.
-
-> Note: The live deployment URL contains `studyabroads`, while the current source code and page structure describe an event website.
+A study abroad website for students exploring international education opportunities. The website presents guidance and information about universities, scholarships, services, and admissions.
 
 ## Live Preview
 
-[Visit the deployed website](https://muskangond025-bot.github.io/studyabroads/)
+[Visit the Global Path website](https://muskangond025-bot.github.io/studyabroads/)
 
 ## Homepage Preview
 
-![Studyabroads homepage screenshot](./studyabroads%20sc.png)
+![Global Path study abroad website homepage](./studyabroads%20sc.png)
 
 ## Highlights
 
-- Event categories and featured event presentation.
-- Services and venue information.
-- Testimonials and FAQ sections.
-- Enquiry and quote-oriented navigation.
-- Smooth-scroll page experience.
+- Study abroad-focused homepage and introduction.
+- Information about universities and scholarship opportunities.
+- Services and admissions information.
+- Contact and admissions portal navigation.
 
 ## Tech Stack
 
@@ -26,7 +23,6 @@ An event-focused website project with dedicated sections for event types, servic
 - TypeScript
 - Vite
 - Tailwind CSS
-- GSAP and Motion-related UI libraries (project dependencies)
 
 ## Run Locally
 
@@ -39,4 +35,4 @@ Use the local URL printed by Vite in your terminal.
 
 ---
 
-Built as an event website project.
+Built as a study abroad website project.
