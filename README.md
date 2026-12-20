@@ -8,6 +8,10 @@ An event-focused website project with dedicated sections for event types, servic
 
 [Visit the deployed website](https://muskangond025-bot.github.io/studyabroads/)
 
+## Homepage Preview
+
+![Studyabroads homepage screenshot](./studyabroads%20sc.png)
+
 ## Highlights
 
 - Event categories and featured event presentation.
